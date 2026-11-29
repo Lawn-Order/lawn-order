@@ -9,163 +9,20 @@
   <meta name="description"
         content="Rasenprobleme erkennen und richtig behandeln: Rotspitzigkeit, Schneeschimmel, Hexenringe, Moos, Poa annua, Hirse, Unkraut, Hundeurin, Düngerschäden und weitere Schadbilder verständlich erklärt.">
 
-  <link rel="stylesheet" href="assets/style.css">
-
-  <style>
-    .article{
-      padding:70px 0 90px;
-    }
-
-    .article-header{
-      max-width:850px;
-      margin-bottom:48px;
-    }
-
-    .article-header h1{
-      margin-bottom:22px;
-    }
-
-    .article-intro{
-      font-size:1.2rem;
-      line-height:1.7;
-      opacity:.82;
-    }
-
-    .article-block{
-      margin-top:30px;
-      padding:30px;
-      border:1px solid rgba(140,255,110,.16);
-      border-radius:28px;
-      background:rgba(255,255,255,.025);
-    }
-
-    .article-block.highlight{
-      border-color:rgba(140,255,110,.4);
-      background:rgba(140,255,110,.05);
-    }
-
-    .article-block h2,
-    .article-block h3{
-      margin-top:0;
-    }
-
-    .article-block p,
-    .article-block li{
-      line-height:1.7;
-    }
-
-    .article-block p{
-      opacity:.82;
-    }
-
-    .article-block ul,
-    .article-block ol{
-      padding-left:1.35rem;
-    }
-
-    .article-block li{
-      margin-bottom:12px;
-    }
-
-    /*
-      Die Bildbereiche bleiben im HTML vorbereitet,
-      werden aber vorerst vollständig ausgeblendet.
-    */
-    .problem-image{
-      display:none;
-    }
-
-    .solution{
-      margin-top:24px;
-      padding:24px;
-      border:1px solid rgba(140,255,110,.3);
-      border-radius:22px;
-      background:rgba(140,255,110,.065);
-    }
-
-    .solution h3{
-      margin:0 0 14px;
-      color:#84df67;
-    }
-
-    .solution ol{
-      margin-bottom:0;
-    }
-
-    .diagnosis{
-      display:grid;
-      gap:18px;
-      margin:22px 0;
-    }
-
-    .diagnosis-card{
-      padding:20px;
-      border-radius:20px;
-      background:rgba(255,255,255,.025);
-      border:1px solid rgba(140,255,110,.12);
-    }
-
-    .diagnosis-card strong{
-      display:block;
-      margin-bottom:7px;
-      color:#84df67;
-    }
-
-    .note{
-      margin-top:22px;
-      padding:20px;
-      border-left:4px solid #84df67;
-      background:rgba(140,255,110,.045);
-      line-height:1.65;
-    }
-
-    .warning{
-      margin-top:22px;
-      padding:20px;
-      border-left:4px solid #e2b45a;
-      background:rgba(226,180,90,.055);
-      line-height:1.65;
-    }
-
-    .step-number{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      width:34px;
-      height:34px;
-      margin-right:10px;
-      border-radius:50%;
-      background:rgba(140,255,110,.13);
-      color:#84df67;
-      font-weight:800;
-    }
-
-    .back-row{
-      margin-top:44px;
-    }
-
-    @media (min-width:760px){
-      .diagnosis{
-        grid-template-columns:1fr 1fr;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/ratgeber.css">
 </head>
 
 <body>
 
 <header>
-  <div class="wrap nav">
-
-    <a class="brand" href="index.html">
-      <img src="assets/lawn-order-profile.png" alt="Lawn & Order">
-      <span>LAWN & ORDER</span>
-    </a>
-
-    <a class="btn" href="index.html#wissen">
-      Rasenratgeber
-    </a>
-
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="index.html#ratgeber">Ratgeber</a>
+      <a href="index.html#vergleich">Mein Rasen</a>
+      <a href="index.html#empfehlung">Empfehlungen</a>
+    </nav>
   </div>
 </header>
 
@@ -176,7 +33,7 @@
 
 <div class="article-header">
 
-  <div class="kicker">RASENPROBLEME VERSTEHEN</div>
+  <div class="eyebrow">RASENPROBLEME VERSTEHEN</div>
 
   <h1>
     Krankheiten, Ungräser & Schadstellen:
@@ -220,7 +77,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">PILZKRANKHEIT</div>
+  <div class="eyebrow">PILZKRANKHEIT</div>
 
   <h2>
     <span class="step-number">1</span>
@@ -228,9 +85,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/rotspitzigkeit.jpg"
-         alt="Rotspitzigkeit im Rasen"
-         loading="lazy">
+    
     <div class="problem-caption">
       Rotspitzigkeit: Typisch sind rötliche bis rosafarbene Strukturen
       an den betroffenen Grashalmen.
@@ -312,7 +167,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">PILZKRANKHEIT</div>
+  <div class="eyebrow">PILZKRANKHEIT</div>
 
   <h2>
     <span class="step-number">2</span>
@@ -320,9 +175,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/schneeschimmel.jpg"
-         alt="Schneeschimmel im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -378,7 +231,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">PILZE</div>
+  <div class="eyebrow">PILZE</div>
 
   <h2>
     <span class="step-number">3</span>
@@ -386,9 +239,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/hexenring.jpg"
-         alt="Hexenring im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -452,7 +303,7 @@
 
 <section class="article-block highlight">
 
-  <div class="kicker">MOOS</div>
+  <div class="eyebrow">MOOS</div>
 
   <h2>
     <span class="step-number">4</span>
@@ -460,9 +311,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/moos-im-rasen.jpg"
-         alt="Moos im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -527,7 +376,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">UNGRAS</div>
+  <div class="eyebrow">UNGRAS</div>
 
   <h2>
     <span class="step-number">5</span>
@@ -535,9 +384,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/poa-annua.jpg"
-         alt="Poa annua im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -601,7 +448,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">UNGRAS</div>
+  <div class="eyebrow">UNGRAS</div>
 
   <h2>
     <span class="step-number">6</span>
@@ -609,9 +456,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/hirse-im-rasen.jpg"
-         alt="Hirse im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -670,7 +515,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">UNKRÄUTER</div>
+  <div class="eyebrow">UNKRÄUTER</div>
 
   <h2>
     <span class="step-number">7</span>
@@ -678,9 +523,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/unkraut-im-rasen.jpg"
-         alt="Unkraut im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -730,7 +573,7 @@
 
 <section class="article-block highlight">
 
-  <div class="kicker">TIERURIN</div>
+  <div class="eyebrow">TIERURIN</div>
 
   <h2>
     <span class="step-number">8</span>
@@ -738,9 +581,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/hundeurin-rasen.jpg"
-         alt="Rasenschaden durch Hundeurin"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -800,7 +641,7 @@
 
 <section class="article-block highlight">
 
-  <div class="kicker">DÜNGERSCHADEN</div>
+  <div class="eyebrow">DÜNGERSCHADEN</div>
 
   <h2>
     <span class="step-number">9</span>
@@ -808,9 +649,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/duengerschaden.jpg"
-         alt="Düngerschaden im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -878,7 +717,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">TROCKENSCHADEN</div>
+  <div class="eyebrow">TROCKENSCHADEN</div>
 
   <h2>
     <span class="step-number">10</span>
@@ -886,9 +725,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/trockenschaden.jpg"
-         alt="Trockenschaden im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -935,7 +772,7 @@
 
 <section class="article-block">
 
-  <div class="kicker">STAUNÄSSE</div>
+  <div class="eyebrow">STAUNÄSSE</div>
 
   <h2>
     <span class="step-number">11</span>
@@ -943,9 +780,7 @@
   </h2>
 
   <div class="problem-image">
-    <img src="assets/staunaesse-rasen.jpg"
-         alt="Staunässe im Rasen"
-         loading="lazy">
+    
   </div>
 
   <p>
@@ -989,7 +824,7 @@
 
 <section class="article-block highlight">
 
-  <div class="kicker">DIAGNOSE</div>
+  <div class="eyebrow">DIAGNOSE</div>
 
   <h2>
     Eine braune Stelle ist noch keine Diagnose
@@ -1079,7 +914,7 @@
 
 
 <div class="back-row">
-  <a class="btn primary" href="index.html#wissen">
+  <a class="button" href="index.html#ratgeber">
     Zurück zum Rasenratgeber
   </a>
 </div>
@@ -1089,23 +924,18 @@
 </main>
 
 
-<footer>
-  <div class="footer-grid wrap">
-
-    <div>
-      © <span id="year"></span> Lawn & Order
-    </div>
-
-    <div class="footer-links">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
-    </div>
-
-  </div>
+<footer class="wrap">
+  <div><strong>Lawn &amp; Order</strong><p>Martins Rasenpflege im Hochsauerland</p></div>
+  <nav aria-label="Weitere Links">
+    <a href="https://www.tiktok.com/@lawnandorder24">TikTok</a>
+    <a href="mailto:passonmartin@gmx.de?subject=Kooperationsanfrage%20Lawn%20%26%20Order">Herstellerkontakt</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+  </nav>
 </footer>
 
 
-<script src="assets/site.js"></script>
+
 
 <!-- Cloudflare Web Analytics -->
 <script type="module"

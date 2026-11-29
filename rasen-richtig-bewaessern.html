@@ -9,115 +9,20 @@
   <meta name="description"
         content="Rasen richtig bewässern: Wie viel Wasser braucht Rasen, wie oft sollte man beregnen und warum ist seltenes, gründliches Bewässern meist besser als tägliches Gießen?">
 
-  <link rel="stylesheet" href="assets/style.css">
-
-  <style>
-    .article {
-      padding: 70px 0 90px;
-    }
-
-    .article-head {
-      max-width: 850px;
-      margin-bottom: 42px;
-    }
-
-    .article-head h1 {
-      margin-bottom: 22px;
-    }
-
-    .article-intro {
-      font-size: 1.18rem;
-      line-height: 1.75;
-      opacity: .82;
-    }
-
-    .article-block {
-      margin-top: 26px;
-      padding: 30px;
-      border: 1px solid rgba(140,255,110,.16);
-      border-radius: 28px;
-      background: rgba(255,255,255,.025);
-    }
-
-    .article-block.highlight {
-      border-color: rgba(140,255,110,.38);
-      background: rgba(140,255,110,.055);
-    }
-
-    .article-block h2 {
-      margin-top: 0;
-      margin-bottom: 14px;
-      font-size: 1.65rem;
-    }
-
-    .article-block h3 {
-      margin-top: 26px;
-      margin-bottom: 10px;
-      font-size: 1.22rem;
-    }
-
-    .article-block p {
-      line-height: 1.72;
-      opacity: .8;
-    }
-
-    .article-block ul {
-      line-height: 1.75;
-      opacity: .8;
-      padding-left: 22px;
-    }
-
-    .step-number {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 34px;
-      height: 34px;
-      margin-bottom: 14px;
-      border-radius: 50%;
-      background: rgba(140,255,110,.12);
-      color: #84df67;
-      font-weight: 900;
-    }
-
-    .note {
-      margin-top: 20px;
-      padding: 18px 20px;
-      border-left: 3px solid #84df67;
-      background: rgba(140,255,110,.045);
-      line-height: 1.65;
-    }
-
-    .back-area {
-      margin-top: 42px;
-    }
-
-    @media (max-width: 760px) {
-      .article {
-        padding-top: 44px;
-      }
-
-      .article-block {
-        padding: 22px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/ratgeber.css">
 </head>
 
 <body>
 
 <header>
-  <div class="wrap nav">
-
-    <a class="brand" href="index.html">
-      <img src="assets/lawn-order-profile.png" alt="Lawn & Order">
-      <span>LAWN & ORDER</span>
-    </a>
-
-    <a class="btn" href="index.html#wissen">
-      Rasenratgeber
-    </a>
-
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="index.html#ratgeber">Ratgeber</a>
+      <a href="index.html#vergleich">Mein Rasen</a>
+      <a href="index.html#empfehlung">Empfehlungen</a>
+    </nav>
   </div>
 </header>
 
@@ -128,7 +33,7 @@
 
     <div class="article-head">
 
-      <div class="kicker">RASEN BEWÄSSERN</div>
+      <div class="eyebrow">RASEN BEWÄSSERN</div>
 
       <h1>
         Rasen richtig bewässern:
@@ -616,7 +521,7 @@
 
 
     <div class="back-area">
-      <a class="btn" href="index.html#wissen">
+      <a class="button" href="index.html#ratgeber">
         ← Zurück zum Rasenratgeber
       </a>
     </div>
@@ -626,23 +531,18 @@
 </main>
 
 
-<footer>
-  <div class="wrap footer-grid">
-
-    <div>
-      © <span id="year"></span> Lawn & Order
-    </div>
-
-    <div class="footer-links">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
-    </div>
-
-  </div>
+<footer class="wrap">
+  <div><strong>Lawn &amp; Order</strong><p>Martins Rasenpflege im Hochsauerland</p></div>
+  <nav aria-label="Weitere Links">
+    <a href="https://www.tiktok.com/@lawnandorder24">TikTok</a>
+    <a href="mailto:passonmartin@gmx.de?subject=Kooperationsanfrage%20Lawn%20%26%20Order">Herstellerkontakt</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+  </nav>
 </footer>
 
 
-<script src="assets/site.js"></script>
+
 
 <!-- Cloudflare Web Analytics -->
 <script type="module"

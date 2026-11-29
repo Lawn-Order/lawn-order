@@ -1,0 +1,57 @@
+/* Article layout extends the shared homepage typography and colours. */
+.article {
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  font-size: 1.0625rem;
+  line-height: 1.72;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.article > .wrap { max-width: 52rem; }
+.article h1 { font-size: clamp(2.65rem, 6vw, 4.8rem); }
+.article h2 { font-size: clamp(1.95rem, 4vw, 3rem); }
+.article h3 { margin: 1.5rem 0 .65rem; font-size: clamp(1.45rem, 3vw, 2rem); }
+.article p + p, .article ul, .article ol { margin-block-start: .85rem; }
+.article ul, .article ol { padding-inline-start: 1.45rem; }
+.article li + li { margin-top: .35rem; }
+.article-head, .article-header { margin-bottom: 2.25rem; }
+.article-intro { font-size: 1.18rem; color: #3e5546; }
+.article-block { border-top: 1px solid var(--line); padding-block: 2rem; }
+.highlight, .decision-card, .diagnosis-card {
+  background: #edf1e5;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border-radius: .25rem;
+}
+.highlight { margin-bottom: 2rem; }
+.decision, .diagnosis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin-block: 1.25rem;
+}
+.highlight .decision-card, .highlight .diagnosis-card { background: var(--paper); }
+.article-block > :first-child, .decision-card > :first-child, .diagnosis-card > :first-child { margin-top: 0; }
+.note, .solution, .warning, .problem-caption {
+  background: #edf1e5;
+  border-inline-start: 3px solid var(--leaf);
+  margin: 1.1rem 0;
+  padding: .85rem 1.1rem;
+}
+.warning { background: #f5efdf; border-color: #946722; }
+.step-number {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.85rem;
+  height: 1.85rem;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 50%;
+  font: 650 .95rem/1 system-ui, sans-serif;
+  letter-spacing: normal;
+  vertical-align: middle;
+}
+.comparison-wrap { max-width: 100%; overflow-x: auto; margin-block: 1.25rem; }
+.comparison-table { width: 100%; min-width: 36rem; border-collapse: collapse; }
+.comparison-table th, .comparison-table td { padding: .75rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.comparison-table th { background: var(--ink); color: var(--paper); }
+.comparison-table tbody tr:nth-child(even) { background: #edf1e5; }
+body > footer { border-top: 1px solid var(--line); }
