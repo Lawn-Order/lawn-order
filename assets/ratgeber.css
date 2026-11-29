@@ -55,3 +55,5 @@
 .comparison-table th { background: var(--ink); color: var(--paper); }
 .comparison-table tbody tr:nth-child(even) { background: #edf1e5; }
 body > footer { border-top: 1px solid var(--line); }
+
+.legal h2 { margin-block: 2rem .85rem; }
