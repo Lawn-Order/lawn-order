@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Eure Fragen, meine Antworten | Lawn &amp; Order</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="assets/fragen.css"></head><body>
+<header><div class="bar wrap"><a class="brand" href="index.html"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a><nav><a href="index.html#ratgeber">Ratgeber</a></nav></div></header>
+<main class="qa wrap"><h1>Eure Fragen, meine Antworten</h1>
+<p>Du hast eine Frage zu deinem Rasen? Beschreibe kurz, was du beobachtest. Ein Foto kannst du mitschicken.</p>
+<form id="frage"><label>Thema<select name="thema" required><option value="">Bitte auswählen</option><option>Neuanlage</option><option>Saat &amp; Nachsaat</option><option>Unkraut</option><option>Schadbilder &amp; Krankheiten</option><option>Bewässerung</option><option>Düngung</option><option>Mähen</option><option>Boden &amp; Pflege</option><option>Geräte</option><option>Sonstiges</option></select></label>
+<label>Spitzname (optional)<input name="name" maxlength="45"></label>
+<label>Deine Frage<textarea name="frage" rows="5" maxlength="2400" required></textarea></label>
+<label>Rasenfoto (optional, JPG, PNG oder WebP bis 8 MB)<input type="file" name="foto" accept="image/jpeg,image/png,image/webp"></label>
+<p>Deine Einsendung ist zunächst privat. Erst wenn ich antworte, erscheinen deine Frage, dein Spitzname, dein Foto und meine Antwort hier für alle sichtbar.</p>
+<button class="button" type="submit">Frage einreichen</button></form><p role="status" id="meldung"></p>
+<section><h2>Beantwortete Fragen</h2><label>Nach Thema filtern<select id="filter"><option value="">Alle Themen</option><option>Neuanlage</option><option>Saat &amp; Nachsaat</option><option>Unkraut</option><option>Schadbilder &amp; Krankheiten</option><option>Bewässerung</option><option>Düngung</option><option>Mähen</option><option>Boden &amp; Pflege</option><option>Geräte</option><option>Sonstiges</option></select></label><div id="antworten"></div></section></main>
+<footer class="wrap"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></footer>
+</body></html>

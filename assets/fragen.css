@@ -1,0 +1,9 @@
+.fragen-link { display:inline-flex; align-items:center; justify-content:center; min-height:44px; margin-left:auto; padding:8px 15px; background:#daebae; color:var(--ink); border-radius:5px; font-weight:700; text-decoration:none; }
+.qa { max-width:48rem; padding-block:3rem; }
+.qa h1 { font-size:clamp(2.7rem,6vw,4.4rem); }
+.qa form,.qa section { margin-top:2rem; padding:clamp(1rem,4vw,2rem); background:#edf1e5; }
+.qa label { display:block; margin:0 0 1rem; font-weight:650; }
+.qa input,.qa textarea,.qa select { display:block; width:100%; margin-top:.35rem; border:1px solid #849683; border-radius:4px; background:white; color:var(--ink); padding:.7rem; font:inherit; }
+.qa button { cursor:pointer; border:0; font:inherit; font-weight:650; }
+.qa [role=status]:not(:empty) { margin:1rem 0; padding:1rem; border-left:3px solid var(--leaf); }
+@media(max-width:760px){ .bar:has(.fragen-link){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}.bar:has(.fragen-link) nav{grid-column:1/-1}.fragen-link{font-size:.9rem} }
