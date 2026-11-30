@@ -1,0 +1,41 @@
+<!doctype html><html lang="de"><head><base target="_top"><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#18372a;background:#f9faf3;font:1rem/1.55 system-ui,sans-serif}form,section{padding:1.25rem;background:#edf1e5;margin-bottom:1rem}label{display:block;font-weight:650;margin:0 0 1rem}input,select,textarea{display:block;width:100%;margin-top:.3rem;padding:.65rem;font:inherit;border:1px solid #80947f;border-radius:4px;background:white;color:#18372a}button{padding:.7rem 1rem;background:#18372a;color:white;border:0;border-radius:4px;font:inherit;cursor:pointer}button:disabled{opacity:.55}article{border-top:1px solid #adbea8;padding:1rem 0}h2,h3{font-family:Georgia,serif}article p{white-space:pre-wrap;overflow-wrap:anywhere}[role=status]:not(:empty){padding:.8rem;background:#edf1e5}
+</style></head><body>
+<form id="form"><label>Thema<select name="topic" required><option value="">Bitte auswählen</option><? for(const topic of topics){ ?><option><?= topic ?></option><? } ?></select></label>
+<label>Spitzname (optional)<input name="name" maxlength="45"></label>
+<label>Deine Frage<textarea name="question" rows="5" required maxlength="2400"></textarea></label>
+<p>Martin prüft deine Frage zuerst. Erst wenn er sie beantwortet und freigibt, erscheinen dein Thema, dein Spitzname, deine Frage und seine Antwort öffentlich. Bitte lass persönliche Kontaktdaten weg.</p>
+<button id="send">Frage einreichen</button></form><p role="status" id="message"></p>
+<section><h2>Beantwortete Fragen</h2><label>Thema filtern<select id="filter"><option value="">Alle Themen</option><? for(const topic of topics){ ?><option><?= topic ?></option><? } ?></select></label><div id="list" aria-live="polite">Fragen werden geladen …</div></section>
+<script>
+const form=document.querySelector('form'), send=document.querySelector('#send'), message=document.querySelector('#message'), filter=document.querySelector('#filter'), list=document.querySelector('#list');
+let attempt=null, entries=[];
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(send.disabled)return;
+  const payload=Object.fromEntries(new FormData(form));
+  const signature=JSON.stringify(payload);
+  if(!attempt || attempt.signature!==signature)attempt={id:crypto.randomUUID(),signature};
+  send.disabled=true;send.textContent='Wird gesendet …';message.textContent='';
+  google.script.run.withSuccessHandler(()=>{
+    form.reset();attempt=null;send.disabled=false;send.textContent='Frage einreichen';
+    message.textContent='Deine Frage ist angekommen. Martin prüft sie. Du musst sie nicht erneut senden.';
+  }).withFailureHandler(()=>{
+    send.disabled=false;send.textContent='Erneut versuchen';message.textContent='Der Eingang konnte nicht bestätigt werden. Dein Text ist noch da. Du kannst es erneut versuchen.';
+  }).submitQuestion({...payload,id:attempt.id});
+});
+function render(){
+  list.replaceChildren();
+  for(const item of entries.filter(x=>!filter.value || x.topic===filter.value)){
+    const article=document.createElement('article');
+    for(const [tag,value] of [['small',item.topic+' · '+(item.name||'Gast')],['h3',item.question],['strong','Martin · Lawn & Order'],['p',item.answer]]){
+      const node=document.createElement(tag);node.textContent=value;article.append(node);
+    }
+    list.append(article);
+  }
+  if(!list.children.length)list.textContent='Hier sind noch keine Antworten veröffentlicht.';
+}
+filter.addEventListener('change',render);
+google.script.run.withSuccessHandler(items=>{entries=items;render()}).withFailureHandler(()=>{list.textContent='Antworten konnten gerade nicht geladen werden.'}).publishedQuestions();
+</script></body></html>
