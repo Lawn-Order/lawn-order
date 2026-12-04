@@ -1,0 +1,20 @@
+.rasen-praxis {
+  display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  align-items:center; gap:clamp(1rem,3vw,1.9rem);
+  margin:1.55rem 0 .45rem; padding:clamp(.9rem,2.1vw,1.5rem);
+  border:1px solid var(--line); border-radius:.55rem; background:#edf1e5;
+}
+.rasen-praxis-bild { min-width:0; }
+.rasen-praxis-bild img,.rasen-praxis-bild video {
+  display:block; width:100%; height:auto; border-radius:.35rem;
+}
+.rasen-praxis-bild video { background:#18251a; }
+.rasen-praxis--hoch .rasen-praxis-bild { max-width:16rem; width:100%; justify-self:center; }
+.rasen-praxis-text { min-width:0; }
+.rasen-praxis-kicker { display:block; color:#38533c; text-transform:uppercase; font-weight:700; font-size:.72rem; letter-spacing:.06em; }
+.rasen-praxis-text strong,.rasen-praxis-verweis strong { display:block; margin:.2rem 0 .4rem; font-size:clamp(1.12rem,2.5vw,1.4rem); line-height:1.3; }
+.rasen-praxis-text p,.rasen-praxis-verweis p { margin:.3rem 0; font-size:.99rem; }
+.rasen-praxis-link { display:inline-block; margin-top:.4rem; font-size:.94rem; font-weight:650; text-decoration:underline; text-underline-offset:.16em; }
+.rasen-praxis-verweis { border-inline-start:3px solid var(--leaf); padding:.85rem 1rem; margin:1.2rem 0 .35rem; background:#edf1e5; }
+.rasen-praxis,.rasen-praxis-verweis { scroll-margin-top:6rem; }
+@media(max-width:640px) { .rasen-praxis { grid-template-columns:minmax(0,1fr); } }
