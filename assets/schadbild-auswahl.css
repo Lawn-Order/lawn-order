@@ -14,3 +14,6 @@
 #rotspitzigkeit,#moos,#hexenringe,#duengerschaden { scroll-margin-top:6rem; }
 @media (max-width:740px) { .schadbild-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:330px) { .schadbild-grid { grid-template-columns:minmax(0,1fr); } }
+
+.schadbild-bildnachweise { margin-top:.75rem; color:#405941; line-height:1.45; }
+.schadbild-bildnachweise a { color:inherit; text-decoration:underline; text-underline-offset:.14em; }
