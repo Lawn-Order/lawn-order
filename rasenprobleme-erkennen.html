@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="style.css?v=hell-2">
   <link rel="stylesheet" href="assets/ratgeber.css?v=hell-2">
   <link rel="stylesheet" href="assets/praxis-medien.css?v=1">
+  <link rel="stylesheet" href="assets/schadbild-auswahl.css?v=1">
 </head>
 
 <body>
@@ -52,6 +53,17 @@
 </div>
 
 
+<nav class="schadbild-nav" id="schadbilder-auswahl" aria-labelledby="schadbild-titel">
+  <h2 id="schadbild-titel">Was fällt dir an deinem Rasen auf?</h2>
+  <p>Wähle ein Anzeichen und spring direkt zum passenden Abschnitt. Die Fotos zeigen meine Rasenpflege, nicht die Schadbilder selbst.</p>
+  <ul class="schadbild-grid">
+    <li><a href="#rotspitzigkeit"><img src="assets/schadbild-feuchter-rasen.webp" width="420" height="240" alt="" loading="lazy" decoding="async"><span><strong>Rötliche Spitzen</strong><small>Zu Rotspitzigkeit</small></span><i aria-hidden="true">↓</i></a></li>
+    <li><a href="#moos"><img src="assets/rasen-lueften-praxis.webp" width="480" height="394" alt="" loading="lazy" decoding="async"><span><strong>Moos im Rasen</strong><small>Zum Abschnitt über Moos</small></span><i aria-hidden="true">↓</i></a></li>
+    <li><a href="#hexenringe"><img src="assets/schadbild-rasenrand.webp" width="420" height="240" alt="" loading="lazy" decoding="async"><span><strong>Ringe im Rasen</strong><small>Zum Abschnitt über Hexenringe</small></span><i aria-hidden="true">↓</i></a></li>
+    <li><a href="#duengerschaden"><img src="assets/duenger-streuwagen-praxis.webp" width="480" height="394" alt="" loading="lazy" decoding="async"><span><strong>Flecken nach dem Düngen</strong><small>Zum Abschnitt über Düngerschäden</small></span><i aria-hidden="true">↓</i></a></li>
+  </ul>
+</nav>
+
 <section class="article-block highlight">
 
   <h2>Erst Ursache finden, dann behandeln</h2>
@@ -76,7 +88,7 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="rotspitzigkeit" tabindex="-1">
 
   <div class="eyebrow">PILZKRANKHEIT</div>
 
@@ -230,7 +242,7 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="hexenringe" tabindex="-1">
 
   <div class="eyebrow">PILZE</div>
 
@@ -302,7 +314,7 @@
 </section>
 
 
-<section class="article-block highlight">
+<section class="article-block highlight" id="moos" tabindex="-1">
 
   <div class="eyebrow">MOOS</div>
 
@@ -640,7 +652,7 @@
 </section>
 
 
-<section class="article-block highlight">
+<section class="article-block highlight" id="duengerschaden" tabindex="-1">
 
   <div class="eyebrow">DÜNGERSCHADEN</div>
 

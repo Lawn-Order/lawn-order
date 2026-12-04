@@ -1,0 +1,7 @@
+.rabattcode-aktion { display:inline; }
+.rabattcode-aktion .code { user-select:all; }
+.rabattcode-button { display:inline-block; padding:.28rem .57rem; min-height:44px; margin:.1rem .18rem; font:inherit; font-size:.84rem; font-weight:700; line-height:1.2; color:#f4f6e9; border:1px solid #b9d1a9; border-radius:.45rem; background:transparent; cursor:pointer; vertical-align:middle; }
+.rabattcode-button[hidden] { display:none; }
+.rabattcode-button:hover { background:#294c3a; }
+.rabattcode-button:focus-visible { outline:2px solid #ddedb3; outline-offset:3px; }
+.rabattcode-status:not(:empty) { display:block; color:#ddedb3; margin:.1rem 0 .5rem; font-size:.88rem; }
