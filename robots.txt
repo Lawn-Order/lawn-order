@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.lawn-order.de/sitemap.xml
+Sitemap: https://lawn-order.de/sitemap.xml
