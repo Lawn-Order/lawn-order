@@ -4,23 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutz | Lawn & Order</title>
-  <link rel="stylesheet" href="style.css?v=hell-2">
-  <link rel="stylesheet" href="assets/ratgeber.css?v=hell-2">
+  <link rel="stylesheet" href="style.css?v=garten-1">
+  <link rel="stylesheet" href="assets/ratgeber.css?v=garten-1">
+  <link rel="icon" href="/assets/gras.svg">
+  <script src="/assets/garten.js" defer></script>
 </head>
 
 <body>
-  <header>
+  <a class="skip" href="#start">Zum Inhalt</a>
+<header>
   <div class="bar wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a>
-    <nav aria-label="Hauptnavigation">
-      <a href="index.html#ratgeber">Ratgeber</a>
-      <a href="index.html#vergleich">Mein Rasen</a>
-      <a href="index.html#empfehlung">Empfehlungen</a>
+    <a class="brand" href="/"><img src="/assets/gras.svg" width="40" height="38" alt="">Lawn &amp; Order</a>
+    <nav id="navigation" aria-label="Hauptnavigation">
+      <a href="/#rasen-check">Rasen-Check</a>
+      <a href="/#ratgeber">Ratgeber</a>
+      <a href="/#vergleich">Mein Garten</a>
+      <a href="/#empfehlung">Empfehlungen</a>
     </nav>
+    <button class="icon-button search" hidden aria-label="Ratgeber durchsuchen" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+    </button>
+    <button class="icon-button menu" hidden aria-label="Menü" aria-expanded="false" aria-controls="navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+    </button>
   </div>
 </header>
 
-  <main class="article legal">
+
+  <main id="start" class="article legal">
     <div class="wrap">
       <div class="eyebrow">Rechtliches</div>
       <h1>Datenschutz</h1>

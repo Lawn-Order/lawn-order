@@ -4,32 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Rasen lüften oder vertikutieren? Was wann hilft | Lawn &amp; Order</title>
+  <title>Soll ich meinen Rasen lüften oder vertikutieren? | Lawn &amp; Order</title>
 
   <meta name="description"
-        content="Lüften, vertikutieren, aerifizieren oder sanden? Erfahre, welche Maßnahme bei Rasenfilz, verdichtetem Boden und anderen Problemen sinnvoll ist.">
+        content="Zieh die Halme auseinander und schau bis auf den Boden. Lerne, wann Lüften reicht, wann Vertikutieren hilft und wie du eine Bodenverdichtung erkennst.">
 
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="assets/ratgeber.css">
+  <link rel="stylesheet" href="style.css?v=garten-1">
+  <link rel="stylesheet" href="assets/ratgeber.css?v=garten-1">
   <link rel="stylesheet" href="assets/praxis-medien.css?v=1">
 <link rel="canonical" href="https://lawn-order.de/rasen-verbessern.html">
+  <link rel="icon" href="/assets/gras.svg">
+  <script src="/assets/garten.js" defer></script>
 </head>
 
 <body>
 
+<a class="skip" href="#start">Zum Inhalt</a>
 <header>
   <div class="bar wrap">
-    <a class="brand" href="/"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a>
-    <nav aria-label="Hauptnavigation">
+    <a class="brand" href="/"><img src="/assets/gras.svg" width="40" height="38" alt="">Lawn &amp; Order</a>
+    <nav id="navigation" aria-label="Hauptnavigation">
+      <a href="/#rasen-check">Rasen-Check</a>
       <a href="/#ratgeber">Ratgeber</a>
-      <a href="/#vergleich">Mein Rasen</a>
+      <a href="/#vergleich">Mein Garten</a>
       <a href="/#empfehlung">Empfehlungen</a>
     </nav>
+    <button class="icon-button search" hidden aria-label="Ratgeber durchsuchen" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+    </button>
+    <button class="icon-button menu" hidden aria-label="Menü" aria-expanded="false" aria-controls="navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+    </button>
   </div>
 </header>
 
 
-<main class="article">
+
+<main id="start" class="article">
 <div class="wrap">
 
 
@@ -37,10 +48,16 @@
 
   <div class="eyebrow">RASEN VERBESSERN</div>
 
-  <h1>
-    Grooming, Lüften, Vertikutieren, Aerifizieren & Sanden:
-    Was braucht dein Rasen wirklich?
-  </h1>
+  <h1>Soll ich meinen Rasen lüften oder vertikutieren?</h1>
+
+  <div class="quick-answer">
+    <p><strong>Kurzantwort</strong> Ist der Rasen dicht und gesund, kannst du meist auf beides verzichten. Zieh an einer schwachen Stelle die Halme auseinander. Was siehst du darunter?</p>
+    <ul>
+      <li>Loses, abgestorbenes Gras? <a href="#lueften">Lüften mit Federzinken</a> reicht oft.</li>
+      <li>Dicker, fester Rasenfilz? Dann kann <a href="#vertikutieren">Vertikutieren</a> helfen.</li>
+      <li>Wasser versickert kaum? <a href="#verdichtung">Prüfe den Boden mit dem Spaten</a>.</li>
+    </ul>
+  </div>
 
   <p class="article-intro">
     Vertikutieren im Frühjahr, anschließend Sand verteilen und vielleicht
@@ -246,13 +263,13 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="lueften" tabindex="-1">
 
   <div class="eyebrow">LÜFTEN</div>
 
   <h2>
     <span class="step-number">4</span>
-    Lüften: abgestorbenes Material aus der Narbe holen
+    Was entfernt ein Rasenlüfter?
   </h2>
 
   <p>
@@ -301,7 +318,7 @@
 </section>
 
 
-<section class="article-block highlight">
+<section class="article-block highlight" id="vertikutieren" tabindex="-1">
 
   <div class="eyebrow">VERTIKUTIEREN</div>
 
@@ -414,13 +431,13 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="aerifizieren" tabindex="-1">
 
   <div class="eyebrow">BODENVERDICHTUNG</div>
 
   <h2>
     <span class="step-number">7</span>
-    Aerifizieren: Jetzt arbeiten wir tatsächlich am Boden
+    Wie hilft Aerifizieren bei verdichtetem Boden?
   </h2>
 
   <p>
@@ -471,7 +488,7 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="verdichtung" tabindex="-1">
 
   <div class="eyebrow">DIAGNOSE</div>
 
@@ -523,7 +540,7 @@
 </section>
 
 
-<section class="article-block highlight">
+<section class="article-block highlight" id="sanden" tabindex="-1">
 
   <div class="eyebrow">SANDEN</div>
 
@@ -904,7 +921,7 @@
   <h2 id="weiterlesen-titel">Passend dazu weiterlesen</h2>
   <ul>
     <li><a href="/rasenprobleme-erkennen.html">Rasenprobleme und ihre Ursachen erkennen</a></li>
-    <li><a href="/richtige-saatgutmischung.html">Passendes Saatgut zum Nachsäen finden</a></li>
+    <li><a href="/richtige-saatgutmischung.html#nachsaat">Passendes Saatgut zum Nachsäen finden</a></li>
   </ul>
 </section>
 

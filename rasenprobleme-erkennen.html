@@ -9,28 +9,40 @@
   <meta name="description"
         content="Braune Flecken, Moos, Pilze oder rosa Fäden im Rasen? Vergleiche Schadbilder mit Fotos und finde heraus, was du bei der jeweiligen Ursache tun kannst.">
 
-  <link rel="stylesheet" href="style.css?v=hell-2">
-  <link rel="stylesheet" href="assets/ratgeber.css?v=hell-2">
+  <link rel="stylesheet" href="style.css?v=garten-1">
+  <link rel="stylesheet" href="assets/ratgeber.css?v=garten-1">
   <link rel="stylesheet" href="assets/praxis-medien.css?v=1">
-  <link rel="stylesheet" href="assets/schadbild-auswahl.css?v=2">
+  <link rel="stylesheet" href="assets/schadbild-auswahl.css?v=garten-1">
 <link rel="canonical" href="https://lawn-order.de/rasenprobleme-erkennen.html">
+  <link rel="icon" href="/assets/gras.svg">
+  <script src="/assets/garten.js" defer></script>
+  <script src="/assets/check.js" defer></script>
 </head>
 
 <body>
 
+<a class="skip" href="#start">Zum Inhalt</a>
 <header>
   <div class="bar wrap">
-    <a class="brand" href="/"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a>
-    <nav aria-label="Hauptnavigation">
+    <a class="brand" href="/"><img src="/assets/gras.svg" width="40" height="38" alt="">Lawn &amp; Order</a>
+    <nav id="navigation" aria-label="Hauptnavigation">
+      <a href="/#rasen-check">Rasen-Check</a>
       <a href="/#ratgeber">Ratgeber</a>
-      <a href="/#vergleich">Mein Rasen</a>
+      <a href="/#vergleich">Mein Garten</a>
       <a href="/#empfehlung">Empfehlungen</a>
     </nav>
+    <button class="icon-button search" hidden aria-label="Ratgeber durchsuchen" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+    </button>
+    <button class="icon-button menu" hidden aria-label="Menü" aria-expanded="false" aria-controls="navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+    </button>
   </div>
 </header>
 
 
-<main class="article">
+
+<main id="start" class="article">
 <div class="wrap">
 
 
@@ -38,10 +50,57 @@
 
   <div class="eyebrow">RASENPROBLEME VERSTEHEN</div>
 
-  <h1>
-    Krankheiten, Ungräser & Schadstellen:
-    Erkennen ist nur der erste Schritt
-  </h1>
+  <h1>Braune Flecken im Rasen – was hilft jetzt?</h1>
+
+  <div class="quick-answer">
+    <p><strong>Kurzantwort</strong> Vergleiche die Erde unter dem Fleck mit der unter gesundem Gras.
+      Ist sie in Wurzeltiefe <a href="#trockenheit">trocken</a> oder
+      <a href="#staunaesse">klatschnass</a>? Lass den Dünger erst einmal stehen.</p>
+    <ul>
+      <li><a href="#hexenringe">Braune Ringe?</a> Teste, wie gut Wasser am Rand versickert.</li>
+      <li><a href="#duengerschaden">Streifen nach dem Düngen?</a> Prüfe die Streubahnen und nimm überschüssige Körner auf.</li>
+      <li><a href="#ursachen">Kein klares Muster?</a> Schau dir Halme und Wurzeln mit der Prüfliste an.</li>
+    </ul>
+  </div>
+
+</div>
+
+
+<nav class="schadbild-nav" id="schadbilder-auswahl" aria-labelledby="schadbild-titel">
+  <h2 id="schadbild-titel">Was fällt dir an deinem Rasen auf?</h2>
+  <p>Wähle das Anzeichen, das am besten passt. Die Bilder zeigen Beispiele. Ähnliche Flecken können verschiedene Ursachen haben.</p>
+  <ul class="schadbild-grid">
+    <li>
+      <a href="#hexenringe" data-symptom="rings">
+        <img src="assets/schadbild-hexenring.webp" width="420" height="240" alt="Dunkelgrüner, ringförmiger Streifen im Rasen." loading="lazy" decoding="async">
+        <span><strong>Ringe im Rasen</strong><small>Achte auf den Bogen im Gras.</small></span><i aria-hidden="true">↓</i>
+      </a>
+    </li>
+    <li>
+      <a href="#duengerschaden" data-symptom="stripes">
+        <img src="assets/schadbild-duengerschaden.webp" width="420" height="240" alt="Vertrocknete, strohbraune Stellen neben grünem Gras." loading="lazy" decoding="async">
+        <span><strong>Braune Streifen oder Flecken</strong><small>Wo wechselt die Farbe plötzlich?</small></span><i aria-hidden="true">↓</i>
+      </a>
+    </li>
+    <li>
+      <a href="#rotspitzigkeit" data-symptom="threads">
+        <img src="assets/schadbild-rotspitzigkeit.webp" width="420" height="240" alt="Rötlich-braune Stellen zwischen grünen Halmen." loading="lazy" decoding="async">
+        <span><strong>Rötliche Fäden</strong><small>Schau dir die Blattspitzen an.</small></span><i aria-hidden="true">↓</i>
+      </a>
+    </li>
+    <li>
+      <a href="#moos" data-symptom="moss">
+        <img src="assets/schadbild-moos.webp" width="420" height="240" alt="Dichtes Moos zwischen einzelnen Grashalmen." loading="lazy" decoding="async">
+        <span><strong>Moos im Rasen</strong><small>Siehst du Polster zwischen den Halmen?</small></span><i aria-hidden="true">↓</i>
+      </a>
+    </li>
+  </ul>
+  <div class="schadbild-bildnachweise"><small>Bildnachweise: <a href="https://commons.wikimedia.org/wiki/File:Mos_in_gazon_(Moss_in_lawn).jpg">Moos im Rasen</a> von Rasbak · <a href="https://commons.wikimedia.org/wiki/File:Scorching-by-fertilizer.JPG">Düngerschaden</a> von Sten Porse. Beide über Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">CC BY-SA 3.0</a>, zugeschnitten und verkleinert. Rotspitzigkeit und Hexenring: Lawn &amp; Order.</small></div>
+</nav>
+
+<section class="article-block highlight">
+
+  <h2>Was steckt hinter braunen Flecken?</h2>
 
   <p class="article-intro">
     Braune Flecken, rote Fäden, helle Stellen, Pilze oder plötzlich
@@ -50,25 +109,6 @@
     irgendeinem Mittel zu behandeln. Erst kommt die Diagnose. Danach
     stellt sich die wichtigere Frage: Was kann ich konkret dagegen tun?
   </p>
-
-</div>
-
-
-<nav class="schadbild-nav" id="schadbilder-auswahl" aria-labelledby="schadbild-titel">
-  <h2 id="schadbild-titel">Was fällt dir an deinem Rasen auf?</h2>
-  <p>Wähle ein Anzeichen und spring direkt zum passenden Abschnitt. Die Bilder zeigen Beispiele. Ähnliche Flecken können verschiedene Ursachen haben.</p>
-  <ul class="schadbild-grid">
-    <li><a href="#rotspitzigkeit"><img src="assets/schadbild-rotspitzigkeit.webp" width="420" height="240" alt="Rasenhalme mit rötlich-braunen Stellen zwischen grünen Halmen." loading="lazy" decoding="async"><span><strong>Rötliche Spitzen</strong><small>Zu Rotspitzigkeit</small></span><i aria-hidden="true">↓</i></a></li>
-    <li><a href="#moos"><img src="assets/schadbild-moos.webp" width="420" height="240" alt="Dichtes Moos zwischen einzelnen Grashalmen." loading="lazy" decoding="async"><span><strong>Moos im Rasen</strong><small>Zum Abschnitt über Moos</small></span><i aria-hidden="true">↓</i></a></li>
-    <li><a href="#hexenringe"><img src="assets/schadbild-hexenring.webp" width="420" height="240" alt="Dunkelgrüner, ringförmiger Streifen im Rasen." loading="lazy" decoding="async"><span><strong>Ringe im Rasen</strong><small>Zum Abschnitt über Hexenringe</small></span><i aria-hidden="true">↓</i></a></li>
-    <li><a href="#duengerschaden"><img src="assets/schadbild-duengerschaden.webp" width="420" height="240" alt="Vertrocknete, strohbraune Stellen neben grünem Gras." loading="lazy" decoding="async"><span><strong>Flecken nach dem Düngen</strong><small>Zum Abschnitt über Düngerschäden</small></span><i aria-hidden="true">↓</i></a></li>
-  </ul>
-  <div class="schadbild-bildnachweise"><small>Bildnachweise: <a href="https://commons.wikimedia.org/wiki/File:Mos_in_gazon_(Moss_in_lawn).jpg">Moos im Rasen</a> von Rasbak · <a href="https://commons.wikimedia.org/wiki/File:Scorching-by-fertilizer.JPG">Düngerschaden</a> von Sten Porse. Beide über Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de">CC BY-SA 3.0</a>, zugeschnitten und verkleinert. Rotspitzigkeit und Hexenring: Lawn &amp; Order.</small></div>
-</nav>
-
-<section class="article-block highlight">
-
-  <h2>Erst Ursache finden, dann behandeln</h2>
 
   <p>
     Viele Schadbilder sehen sich auf den ersten Blick erstaunlich ähnlich.
@@ -87,6 +127,10 @@
     konkrete Maßnahmen.
   </div>
 
+  <p>Fallen dir vor allem andere Pflanzen auf? Hier geht es direkt zur
+    <a href="#einjaehrige-rispe">Einjährigen Rispe</a>, zu
+    <a href="#hirse">Hirse</a> und zu <a href="#unkraut">Löwenzahn und Klee</a>.</p>
+
 </section>
 
 
@@ -96,15 +140,12 @@
 
   <h2>
     <span class="step-number">1</span>
-    Rotspitzigkeit
+    Sind rote Fäden an den Halmen ein Zeichen für Rotspitzigkeit?
   </h2>
 
-  <div class="problem-image">
-    
-    <div class="problem-caption">
-      Rotspitzigkeit: Typisch sind rötliche bis rosafarbene Strukturen
-      an den betroffenen Grashalmen.
-    </div>
+  <div class="problem-caption">
+    Rotspitzigkeit: Typisch sind rötliche bis rosafarbene Strukturen
+    an den betroffenen Grashalmen.
   </div>
 
   <div class="diagnosis">
@@ -180,18 +221,14 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="schneeschimmel" tabindex="-1">
 
   <div class="eyebrow">PILZKRANKHEIT</div>
 
   <h2>
     <span class="step-number">2</span>
-    Schneeschimmel
+    Kann sich Schneeschimmel auch ohne Schnee bilden?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Trotz seines Namens benötigt Schneeschimmel keine geschlossene
@@ -250,28 +287,41 @@
 
   <h2>
     <span class="step-number">3</span>
-    Hexenringe
+    Sind braune oder dunkelgrüne Ringe Hexenringe?
   </h2>
 
-  <div class="problem-image">
-    
-  </div>
+  <p>
+    Pilze entlang eines Bogens oder ein Ring, der sich mit der Zeit ausbreitet,
+    können auf einen Hexenring hindeuten. Bei einem kleinen braunen Fleck
+    mit sattgrünem Saum kommt auch <a href="#hundeurin">Hundeurin</a> infrage.
+    Nach längerer kühler Nässe können runde, verklebte Stellen zu
+    <a href="#schneeschimmel">Schneeschimmel</a> passen.
+  </p>
 
   <p>
-    Unter der Grasnarbe wächst ein Pilzmyzel durch den Boden. Je nach
+    <strong>So vergleichst du die Stellen.</strong> Gieße langsam die gleiche kleine
+    Menge Wasser auf den Ring und auf eine gleich große Fläche im gesunden
+    Gras daneben. Versickert das Wasser am Ring langsamer? Prüfe nach einigen
+    Minuten auch die Feuchte unter den Halmen. Der Test zeigt Unterschiede
+    bei der Wasseraufnahme. Er beweist keinen Pilzbefall.
+  </p>
+
+  <p>
+    Bei einem Hexenring wächst ein Pilzmyzel unter der Grasnarbe durch den Boden. Je nach
     Pilz und Ausprägung können lediglich Pilzfruchtkörper auftreten,
     das Gras kann ringförmig stärker wachsen oder tatsächlich geschädigt
     werden.
   </p>
 
   <p>
+    Ist der Ring nur dunkler und das Gras gesund, reicht es zunächst, ihn zu beobachten.
     Problematisch wird es insbesondere dann, wenn der Boden im Bereich
     des Pilzgeflechtes Wasser nur noch schlecht aufnimmt.
   </p>
 
   <div class="solution">
 
-    <h3>Das würde ich bei einer geschädigten Zone tun</h3>
+    <h3>Was hilft bei einem geschädigten, wasserabweisenden Ring?</h3>
 
     <ol>
       <li>
@@ -322,12 +372,8 @@
 
   <h2>
     <span class="step-number">4</span>
-    Moos: Das sichtbare Problem ist häufig nur das Symptom
+    Warum kommt das Moos immer wieder?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Moos ist häufig dort erfolgreich, wo die Bedingungen für
@@ -368,6 +414,7 @@
         <strong>Lücken nachsäen.</strong>
         Offene Bodenstellen sollten möglichst schnell wieder durch
         geeignete Rasengräser besetzt werden.
+        So findest du <a href="/richtige-saatgutmischung.html#nachsaat">Saatgut für die Nachsaat</a>.
       </li>
 
       <li>
@@ -389,18 +436,14 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="einjaehrige-rispe" tabindex="-1">
 
   <div class="eyebrow">UNGRAS</div>
 
   <h2>
     <span class="step-number">5</span>
-    Poa annua – Einjährige Rispe
+    Wie werde ich die Einjährige Rispe (Poa annua) los?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Poa annua ist selbst ein Gras. Genau das macht die Bekämpfung im
@@ -461,18 +504,14 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="hirse" tabindex="-1">
 
   <div class="eyebrow">UNGRAS</div>
 
   <h2>
     <span class="step-number">6</span>
-    Hirse im Rasen
+    Was hilft gegen Hirse im Rasen?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Unter dem Sammelbegriff Hirse werden verschiedene wärmeliebende
@@ -528,18 +567,14 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="unkraut" tabindex="-1">
 
   <div class="eyebrow">UNKRÄUTER</div>
 
   <h2>
     <span class="step-number">7</span>
-    Löwenzahn, Klee, Wegerich & Co.
+    Wie gehe ich mit Löwenzahn, Klee und Wegerich um?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Einzelne Unkräuter sind zunächst kein Hinweis darauf, dass mit dem
@@ -586,18 +621,14 @@
 </section>
 
 
-<section class="article-block highlight">
+<section class="article-block highlight" id="hundeurin" tabindex="-1">
 
   <div class="eyebrow">TIERURIN</div>
 
   <h2>
     <span class="step-number">8</span>
-    Hundeurin: braune Mitte, dunkelgrüner Rand
+    Braune Mitte, dunkelgrüner Rand – war das Hundeurin?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Typisch sind relativ kleine abgestorbene oder gelbliche Stellen,
@@ -660,12 +691,22 @@
 
   <h2>
     <span class="step-number">9</span>
-    Zu viel Dünger: Wenn gut gemeint zu viel war
+    Warum hat der Rasen nach dem Düngen braune Streifen?
   </h2>
 
-  <div class="problem-image">
-    
-  </div>
+  <p>
+    Vergleiche die Streifen mit dem Weg des Streuwagens. Wo sich Bahnen
+    überlappen oder beim Wenden weiter Körner fallen, landet leicht zu viel
+    Dünger. Prüfe auch, ob noch Häufchen zwischen den Halmen liegen.
+    Dünge die hellen Streifen vorerst nicht nach.
+  </p>
+
+  <p>
+    Stimmen die Bahnen nicht überein? Auch <a href="#trockenheit">ungleichmäßige
+    Bewässerung</a> oder ein <a href="/rasen-richtig-maehen.html#schnitthoehe">zu tiefer
+    Schnitt</a> können Streifen hinterlassen. Vergleiche die Feuchte im
+    Wurzelbereich und die Halmlänge im braunen und im grünen Bereich.
+  </p>
 
   <p>
     Überdosierter mineralischer Dünger kann durch seine hohe
@@ -684,7 +725,7 @@
       </li>
 
       <li>
-        Die Fläche anschließend gründlich bewässern, sofern die
+        Die Fläche anschließend <a href="/rasenduenger-verstehen.html#einwaessern">gründlich bewässern</a>, sofern die
         Bodenverhältnisse eine ausreichende Versickerung zulassen.
       </li>
 
@@ -723,31 +764,34 @@
 
   <div class="note">
     Deshalb Dünger möglichst gleichmäßig ausbringen, die Fläche kennen
-    und die Dosierung in Gramm pro Quadratmeter berechnen. Bei Dünger
+    und die <a href="/rasenduenger-verstehen.html#dosierung">Dosierung in Gramm pro Quadratmeter berechnen</a>. Bei Dünger
     ist eine höhere Menge nicht automatisch besser.
   </div>
 
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="trockenheit" tabindex="-1">
 
   <div class="eyebrow">TROCKENSCHADEN</div>
 
   <h2>
     <span class="step-number">10</span>
-    Trockenheit und Hitze
+    Woran erkenne ich, dass mein Rasen zu trocken ist?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Bei Wassermangel verlieren Gräser zunächst ihre Spannung. Der Rasen
     kann stumpfer, graugrün oder bläulich wirken und Fußspuren richten
     sich langsamer wieder auf. Bei stärkerem Stress wird der Bestand
     gelb und schließlich braun.
+  </p>
+
+  <p>
+    Ist die Erde nur an einigen Stellen trocken? Stelle beim nächsten
+    Bewässern gleiche, gerade Gefäße in die grünen und die braunen
+    Bereiche und <a href="/rasen-richtig-bewaessern.html#regner-test">vergleiche die aufgefangene Wassermenge</a>.
+    So erkennst du, welche Stellen der Regner kaum erreicht.
   </p>
 
   <div class="solution">
@@ -785,18 +829,14 @@
 </section>
 
 
-<section class="article-block">
+<section class="article-block" id="staunaesse" tabindex="-1">
 
   <div class="eyebrow">STAUNÄSSE</div>
 
   <h2>
     <span class="step-number">11</span>
-    Zu viel Wasser kann ebenfalls zum Problem werden
+    Was hilft, wenn Wasser im Rasen stehen bleibt?
   </h2>
-
-  <div class="problem-image">
-    
-  </div>
 
   <p>
     Ein dauerhaft wassergesättigter Boden enthält zu wenig Luft für
@@ -814,7 +854,7 @@
       </li>
 
       <li>
-        Prüfen, ob Bodenverdichtung die Versickerung behindert.
+        Prüfen, ob <a href="/rasen-verbessern.html#verdichtung">Bodenverdichtung</a> die Versickerung behindert.
       </li>
 
       <li>
@@ -837,15 +877,16 @@
 </section>
 
 
-<section class="article-block highlight">
+<section class="article-block highlight" id="ursachen" tabindex="-1">
 
   <div class="eyebrow">DIAGNOSE</div>
 
   <h2>
-    Eine braune Stelle ist noch keine Diagnose
+    Wie grenze ich die Ursache selbst ein?
   </h2>
 
   <p>
+    Eine braune Stelle ist noch keine Diagnose.
     Genau deshalb würde ich bei unbekannten Schäden nicht sofort zum
     Dünger, Fungizid oder Unkrautvernichter greifen.
   </p>

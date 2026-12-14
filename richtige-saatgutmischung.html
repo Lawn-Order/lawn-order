@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Welche Rasensaat passt? Saatgut für Sonne, Schatten &amp; Nachsaat | Lawn &amp; Order</title>
+  <title>Welche Rasensaat passt zu meinem Garten? | Lawn &amp; Order</title>
 
   <meta name="description"
-        content="Rasensaat verstehen: Premiumsaat, Grasarten und Rasensorten, Konkurrenzkraft, RSM, Schattenrasen, Trockenlagen, Poa annua und die richtige Saatmischung verständlich erklärt.">
+        content="So findest du eine passende Mischung für Sonne, Schatten oder eine stark beanspruchte Fläche. Drei Bilder zeigen, wie du kahle Stellen nachsäst.">
 
-  <link rel="stylesheet" href="style.css?v=hell-2">
-  <link rel="stylesheet" href="assets/ratgeber.css?v=hell-2">
+  <link rel="stylesheet" href="style.css?v=garten-1">
+  <link rel="stylesheet" href="assets/ratgeber.css?v=garten-1">
   <style>
     .nachsaat-praxis { margin-block-start: 1.75rem; }
     .nachsaat-bilder {
@@ -23,33 +23,50 @@
     .nachsaat-bilder figcaption { padding: .8rem .9rem; font-size: .95rem; line-height: 1.45; }
   </style>
 <link rel="canonical" href="https://lawn-order.de/richtige-saatgutmischung.html">
+  <link rel="icon" href="/assets/gras.svg">
+  <script src="/assets/garten.js" defer></script>
 </head>
 
 <body>
 
+<a class="skip" href="#start">Zum Inhalt</a>
 <header>
   <div class="bar wrap">
-    <a class="brand" href="/"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a>
-    <nav aria-label="Hauptnavigation">
+    <a class="brand" href="/"><img src="/assets/gras.svg" width="40" height="38" alt="">Lawn &amp; Order</a>
+    <nav id="navigation" aria-label="Hauptnavigation">
+      <a href="/#rasen-check">Rasen-Check</a>
       <a href="/#ratgeber">Ratgeber</a>
-      <a href="/#vergleich">Mein Rasen</a>
+      <a href="/#vergleich">Mein Garten</a>
       <a href="/#empfehlung">Empfehlungen</a>
     </nav>
+    <button class="icon-button search" hidden aria-label="Ratgeber durchsuchen" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+    </button>
+    <button class="icon-button menu" hidden aria-label="Menü" aria-expanded="false" aria-controls="navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+    </button>
   </div>
 </header>
 
 
-<main class="article">
+
+<main id="start" class="article">
   <div class="wrap">
 
     <div class="article-header">
 
       <div class="eyebrow">RASENSAAT VERSTEHEN</div>
 
-      <h1>
-        Die richtige Saatgutmischung:
-        Hier entscheidet sich, was später wachsen kann
-      </h1>
+      <h1>Welche Rasensaat passt zu meinem Garten?</h1>
+
+      <div class="quick-answer">
+        <p><strong>Kurzantwort</strong> Für einen sonnigen Spielrasen eignen sich oft Deutsches Weidelgras und Wiesenrispe. Im Halbschatten mit wenig Belastung kommt auch Rotschwingel infrage.</p>
+        <ul>
+          <li>Beobachte, <a href="#standort">wie viel Sonne die Fläche bekommt</a>.</li>
+          <li>Vergleiche die <a href="#grasarten">Grasarten auf der Packung</a> mit deinen Anforderungen.</li>
+          <li>Nur einzelne Lücken? <a href="#nachsaat">So säst du kahle Stellen nach</a>.</li>
+        </ul>
+      </div>
 
       <p class="article-intro">
         Boden vorbereiten, bewässern, düngen und regelmäßig mähen:
@@ -235,7 +252,7 @@
     </section>
 
 
-    <section class="article-block highlight">
+    <section class="article-block highlight" id="grasarten" tabindex="-1">
 
       <div class="eyebrow">GRASKUNDE</div>
 
@@ -320,7 +337,7 @@
         zeigen aber, warum die Sortenbezeichnung überhaupt relevant ist.
       </p>
 
-      <div class="comparison-wrap">
+      <div class="comparison-wrap" role="region" aria-label="Rasensorten im Vergleich" tabindex="0">
         <table class="comparison-table">
           <thead>
             <tr>
@@ -634,7 +651,7 @@
     </section>
 
 
-    <section class="article-block highlight">
+    <section class="article-block highlight" id="standort" tabindex="-1">
 
       <div class="eyebrow">STANDORT</div>
 
@@ -826,13 +843,13 @@
     </section>
 
 
-    <section class="article-block">
+    <section class="article-block" id="nachsaat" tabindex="-1">
 
       <div class="eyebrow">NACHSAAT</div>
 
       <h2>
         <span class="step-number">15</span>
-        Bei einer Nachsaat gelten andere Prioritäten
+        Welche Mischung eignet sich für die Nachsaat?
       </h2>
 
       <p>
@@ -1051,7 +1068,7 @@
   <h2 id="weiterlesen-titel">Passend dazu weiterlesen</h2>
   <ul>
     <li><a href="/rasen-neu-anlegen.html">Rasen neu anlegen oder renovieren</a></li>
-    <li><a href="/rasen-richtig-bewaessern.html">Richtig bewässern</a></li>
+    <li><a href="/rasen-richtig-bewaessern.html#neusaat">Frische Saat richtig bewässern</a></li>
   </ul>
 </section>
 
