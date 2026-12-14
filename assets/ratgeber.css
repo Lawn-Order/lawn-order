@@ -57,3 +57,23 @@
 body > footer { border-top: 1px solid var(--line); }
 
 .legal h2 { margin-block: 2rem .85rem; }
+
+.article { padding-block: clamp(2rem, 4vw, 4rem); }
+.article h1 { font-size: clamp(2.2rem, 5vw, 4rem); }
+.article h2 { line-height: 1.16; }
+.article p a, .article li a:not([data-symptom]) { color: var(--green); font-weight: 650; }
+.article .quick-answer {
+  background: var(--tint);
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.65rem);
+}
+.quick-answer strong:first-child { color: var(--green); }
+.quick-answer ul { margin-bottom: 0; }
+.article .article-block, .article .diagnosis-card, .article .decision-card { border-radius: .85rem; }
+.article .article-block:not(.highlight) { border-radius: 0; }
+.article .article-block:target:focus { outline: none; }
+.article .article-block:target h2 { border-left: 4px solid var(--leaf); padding-left: .65rem; }
+.article .back-area { margin-top: 1.5rem; }
+.article .comparison-wrap:focus-visible { outline-offset: 0; }
+.quick-answer p > strong:first-child { display: block; margin-bottom: .35rem; }

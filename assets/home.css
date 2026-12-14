@@ -1,0 +1,154 @@
+@font-face {
+  font-family: Fraunces; font-style: italic; font-weight: 100 900;
+  src: url(fonts/fraunces-italic.woff2) format("woff2");
+  font-display: swap;
+}
+.hero { display: grid; gap: 1.5rem; padding-block: 1.8rem 2rem; align-items: center }
+.intro h1 {
+  font-size: clamp(2.85rem, 11vw, 4.65rem); line-height: 1;
+  font-weight: 570; letter-spacing: -.055em; margin: .85rem 0 1.4rem;
+}
+.intro em { font-weight: 500; color: #387642; position: relative; white-space: nowrap }
+.intro em::after {
+  content: ""; position: absolute; width: 68%; height: .17em; left: 26%; bottom: -.045em;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 300 18' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23acd263' d='M1 13 Q135 -9 295 9 Q308 15 281 13 Q137 5 5 17Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+}
+.intro > p:not(.eyebrow) { max-width: 46ch; font-size: clamp(1rem, 1.45vw, 1.18rem); line-height: 1.5 }
+.actions { display: grid; gap: .6rem; margin-top: 1.25rem }
+.actions .button { min-height: 2.95rem }
+.garden { position: relative; min-width: 0 }
+.compare { --split: 28%; display: grid; position: relative; overflow: hidden; border-radius: 1.3rem; isolation: isolate }
+.compare { height: clamp(12rem, 54vw, 21rem) }
+.compare img { width: 100%; position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: center 45% }
+/* Show the snow rather than the paving at the left of the winter detail. */
+.compare #winter {
+  width: 195%; left: -95%;
+  clip-path: inset(0 calc((100% - var(--split)) / 1.95) 0 0);
+}
+.month, .film {
+  display: inline-flex; gap: .4rem; align-items: center; position: absolute; font-size: .82rem;
+  padding: .38rem .75rem; border-radius: 2rem; font-weight: 650;
+}
+.month { top: .8rem; color: white; background: #102518b5; backdrop-filter: blur(7px); pointer-events: none }
+.cold { left: .8rem }
+.warm { right: .8rem }
+.divider {
+  position: absolute; inset-block: 0; left: clamp(1.5rem, var(--split), 100% - 1.5rem); width: 3px;
+  transform: translateX(-50%); background: white; box-shadow: 0 0 8px #0003;
+}
+.divider svg {
+  background: white; border-radius: 50%; width: 2.85rem; height: 2.85rem;
+  padding: .55rem; stroke-width: 2.3; color: var(--ink);
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  box-shadow: 0 3px 14px #0002;
+}
+.compare input {
+  cursor: ew-resize; position: absolute; top: 0; left: -9px;
+  opacity: 0; margin: 0; width: calc(100% + 18px); height: 100%; touch-action: pan-y;
+}
+.compare:focus-within { outline: 3px solid #ae5617; outline-offset: 4px }
+.garden figcaption { font-size: .82rem; margin-top: .6rem; text-align: center; color: #576457 }
+.film { bottom: 3rem; right: 1rem; text-decoration: none; background: #fffffff5; color: var(--ink); padding: .65rem .95rem; min-height: 44px }
+.film:hover { background: white; box-shadow: 0 2px 14px #0003 }
+.film span { color: #526055; font-weight: 500; padding-left: .55rem; border-left: 1px solid #c7d0c3 }
+#flug { width: min(94vw, 46vh); padding: 0; color: white; background: var(--ink) }
+#flug video { width: 100%; display: block; aspect-ratio: 9/16; max-height: 74dvh }
+#flug p { padding: .85rem 1rem; font-size: .92rem }
+#flug .close { z-index: 1 }
+
+.check { background: var(--tint); padding-block: clamp(1.8rem, 2.8vw, 2.6rem); scroll-margin-top: 0 }
+.check-title { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: .65rem 0 1.5rem }
+.check-title h2 { margin: 0 }
+.time { display: flex; align-items: center; gap: .4rem; font-size: .92rem; color: #475f4b; white-space: nowrap }
+.schadbild-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin: 0; padding: 0; list-style: none }
+.schadbild-grid a {
+  display: flex; flex-direction: column; height: 100%; overflow: hidden;
+  border-radius: 1.05rem; background: white; color: var(--ink);
+  text-decoration: none; position: relative; box-shadow: 0 2px 6px #19371e0a;
+}
+.schadbild-grid img { width: 100%; height: auto; aspect-ratio: 1.8; object-fit: cover }
+.schadbild-grid span { display: block; padding: .8rem; line-height: 1.26 }
+.schadbild-grid strong { font-size: 1.02rem; letter-spacing: -.02em }
+.schadbild-grid small { display: block; margin-top: .38rem; font-size: .88rem; line-height: 1.35; color: #586459 }
+.schadbild-grid i { display: grid; place-items: center; position: absolute; width: 2.15rem; height: 2.15rem; right: .7rem; top: .7rem; background: #fffffff0; border-radius: 50%; font: 1.25rem/1 "DM Sans", sans-serif }
+.schadbild-grid a:hover i { color: white; background: var(--green) }
+.schadbild-grid a:hover { box-shadow: 0 4px 16px #27452320 }
+.more { margin-top: 1.45rem; font-size: .94rem }
+.more > a { text-decoration: none }
+.more strong { color: var(--green); text-decoration: underline; text-underline-offset: .2em }
+.more details { margin-top: .8rem; color: #50644f }
+.more summary { font-size: .85rem; cursor: pointer }
+.more details[open] summary { margin-bottom: .5rem }
+
+.guides, .reco { padding-block: clamp(2.5rem, 6vw, 5rem) }
+.care, .recogrid { display: grid; row-gap: 2rem }
+.topics a { display: flex; align-items: center; gap: .9rem; padding: 1.2rem 0; text-decoration: none; border-top: 1px solid var(--line); font-size: .94rem }
+.topics strong { display: block; font-size: 1.15rem; color: var(--ink) }
+.topics a::after { content: "→"; font-size: 1.4rem; margin-left: auto }
+.topics svg { color: var(--leaf); width: 1.8rem; height: 1.8rem }
+.topics a:hover strong { text-decoration: underline }
+.recogrid { gap: 1rem }
+.reco { background: var(--ink); color: white }
+.reco h2 { color: white; margin-bottom: 0 }
+.reco .eyebrow, .code { color: #d3eaa8 }
+.code { letter-spacing: .04em }
+.reco p + p { margin-top: 1rem }
+.pale { color: var(--ink); background: #d3eaa8; margin-top: 1rem }
+.pale:hover { background: white }
+@media (max-width: 649px) {
+  .intro .eyebrow, .check .eyebrow { font-size: .72rem }
+  .month { font-size: .72rem; gap: .22rem; padding: .3rem .5rem; top: .55rem }
+  .cold { left: .55rem }
+  .warm { right: .55rem }
+  .film { right: .6rem; bottom: 2.55rem; padding: .55rem .85rem }
+  .garden figcaption { font-size: .76rem }
+  .check .wrap { position: relative }
+  .check-title { margin-bottom: 1.2rem }
+  .time { position: absolute; top: 0; right: 0; font-size: .77rem }
+  .schadbild-grid { gap: .7rem }
+  .schadbild-grid i { width: 1.65rem; height: 1.65rem; top: .4rem; right: .4rem; font-size: 1rem }
+}
+@media (min-width: 650px) {
+  .actions { display: flex; flex-wrap: wrap }
+  .care, .recogrid { grid-template-columns: 1fr 1fr; column-gap: 3.5rem }
+  .more { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem }
+  .more details { margin: 0; max-width: 55% }
+  .more summary { text-align: right }
+}
+@media (min-width: 890px) {
+  .hero { grid-template-columns: 1fr 1.08fr; gap: 4%; padding-block: clamp(2.25rem, 3.3vw, 3.25rem) }
+  .intro h1 { font-size: clamp(3.9rem, 6.05vw, 5.25rem); margin-block: 1.2rem 1.85rem }
+  .actions { margin-top: 1.9rem; gap: .75rem }
+  .actions .button { min-height: 3.25rem; font-size: clamp(.86rem, 1.17vw, .97rem); padding-inline: clamp(.9rem, 1.23vw, 1.05rem) }
+  .compare { border-radius: 1.6rem }
+  .compare { height: clamp(22rem, 29vw, 24.5rem) }
+  .month { top: 1.3rem; font-size: .9rem; padding: .42rem .88rem }
+  .cold { left: 1.3rem }
+  .warm { right: 1.3rem }
+  .film { bottom: 1.3rem; right: 1.3rem; padding: .8rem 1.15rem; font-size: .92rem; gap: .6rem }
+  .garden figcaption { position: absolute; width: 100% }
+  .schadbild-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.9rem, 1.6vw, 1.45rem) }
+  .schadbild-grid span { padding: 1.1rem }
+  .schadbild-grid strong { font-size: clamp(1.05rem, 1.35vw, 1.21rem) }
+  .schadbild-grid small { font-size: .94rem }
+}
+
+.mowing { border-radius: 1.3rem; background: var(--tint); overflow: hidden; align-self: start }
+.clip { display: block; position: relative; color: white }
+.clip:focus-visible { outline-offset: -5px; outline-color: white }
+.clip img { display: block; width: 100%; height: clamp(11rem, 23vw, 18rem); object-fit: cover; object-position: 50% 51% }
+.clip span { position: absolute; bottom: .9rem; left: .9rem; font-weight: 650; font-size: .86rem; background: #102518d9; padding: .6rem 1rem; border-radius: 2rem }
+.clip:hover span { background: var(--ink) }
+.calculator { padding: clamp(1.25rem, 2.5vw, 2rem) }
+.calculator h3 { font-size: 1.9rem; margin-bottom: .65rem }
+.calculator a { display: inline-block; font-weight: 660; color: var(--green); margin-top: 1rem }
+.estimate label { display: flex; justify-content: space-between; margin-top: 1rem; align-items: baseline }
+.estimate b { color: var(--green); font-size: 1.3rem }
+.estimate input { margin: 0; width: 100%; accent-color: var(--green); height: 44px; cursor: pointer }
+.estimate output { display: block; color: var(--ink); font-weight: 700 }
+.estimate p { font-size: .92rem; margin-top: .5rem }
+@media (min-width: 650px) {
+  .care { align-items: start; column-gap: 5% }
+  .topics a { padding-block: 1.32rem }
+}
+.clip svg { vertical-align: middle; margin-right: .25rem }

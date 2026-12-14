@@ -4,41 +4,58 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Rasen neu anlegen oder renovieren | Lawn & Order</title>
+  <title>Muss ich meinen Rasen neu anlegen? | Lawn &amp; Order</title>
 
   <meta name="description"
-        content="Rasen neu anlegen oder vorhandenen Rasen renovieren: zwei Wege zur neuen Rasenfläche mit Bodenbearbeitung, Saat, Starterdünger und richtiger Bewässerung.">
+        content="Reicht eine Renovierung? Prüfe den Boden und wähle den passenden Weg für deinen Rasen. Beide Anleitungen führen Schritt für Schritt bis zur Bewässerung.">
 
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="assets/ratgeber.css">
+  <link rel="stylesheet" href="style.css?v=garten-1">
+  <link rel="stylesheet" href="assets/ratgeber.css?v=garten-1">
 <link rel="canonical" href="https://lawn-order.de/rasen-neu-anlegen.html">
+  <link rel="icon" href="/assets/gras.svg">
+  <script src="/assets/garten.js" defer></script>
 </head>
 
 <body>
 
+<a class="skip" href="#start">Zum Inhalt</a>
 <header>
   <div class="bar wrap">
-    <a class="brand" href="/"><img src="assets/logo.webp" alt="">Lawn &amp; Order</a>
-    <nav aria-label="Hauptnavigation">
+    <a class="brand" href="/"><img src="/assets/gras.svg" width="40" height="38" alt="">Lawn &amp; Order</a>
+    <nav id="navigation" aria-label="Hauptnavigation">
+      <a href="/#rasen-check">Rasen-Check</a>
       <a href="/#ratgeber">Ratgeber</a>
-      <a href="/#vergleich">Mein Rasen</a>
+      <a href="/#vergleich">Mein Garten</a>
       <a href="/#empfehlung">Empfehlungen</a>
     </nav>
+    <button class="icon-button search" hidden aria-label="Ratgeber durchsuchen" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+    </button>
+    <button class="icon-button menu" hidden aria-label="Menü" aria-expanded="false" aria-controls="navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+    </button>
   </div>
 </header>
 
 
-<main class="article">
+
+<main id="start" class="article">
   <div class="wrap">
 
     <div class="article-head">
 
       <div class="eyebrow">NEUANLAGE & RENOVIERUNG</div>
 
-      <h1>
-        Rasen neu anlegen:
-        gründlich oder schnell?
-      </h1>
+      <h1>Muss ich meinen Rasen neu anlegen?</h1>
+
+      <div class="quick-answer">
+        <p><strong>Kurzantwort</strong> Ist die Fläche eben und der Boden durchlässig, reicht bei lückigem Rasen oft eine Renovierung. Bei tiefen Senken oder Staunässe solltest du zuerst die Ursache beheben.</p>
+        <ul>
+          <li>Versickert Regen nur langsam? <a href="/rasen-verbessern.html#verdichtung">Prüfe, ob der Boden verdichtet ist</a>.</li>
+          <li>Der Boden ist in Ordnung? <a href="#renovierung">Renoviere die Fläche mit einer Nachsaat</a>.</li>
+          <li>Du musst den Boden neu aufbauen? <a href="#neuanlage">So legst du den Rasen neu an</a>.</li>
+        </ul>
+      </div>
 
       <p class="article-intro">
         Eine schlechte Rasenfläche muss nicht automatisch komplett
@@ -84,7 +101,7 @@
     </section>
 
 
-    <section class="article-block">
+    <section class="article-block" id="neuanlage" tabindex="-1">
 
       <div class="eyebrow">VARIANTE 1</div>
 
@@ -363,7 +380,7 @@
     </section>
 
 
-    <section class="article-block">
+    <section class="article-block" id="renovierung" tabindex="-1">
 
       <div class="eyebrow">VARIANTE 2</div>
 
@@ -629,8 +646,8 @@
     <section class="article-block highlight" aria-labelledby="weiterlesen-titel">
   <h2 id="weiterlesen-titel">Passend dazu weiterlesen</h2>
   <ul>
-    <li><a href="/richtige-saatgutmischung.html">Rasensaat für deinen Standort auswählen</a></li>
-    <li><a href="/rasen-richtig-bewaessern.html">Den Rasen richtig bewässern</a></li>
+    <li><a href="/richtige-saatgutmischung.html#standort">Rasensaat für deinen Standort auswählen</a></li>
+    <li><a href="/rasen-richtig-bewaessern.html#neusaat">Frisch gesäten Rasen richtig bewässern</a></li>
   </ul>
 </section>
 
